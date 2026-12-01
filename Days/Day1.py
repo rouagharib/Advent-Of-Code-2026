@@ -11,7 +11,9 @@ for id in ids:
         counts[id]=1
 #return the top 3 numbers
 top3=sorted(counts,key=counts.get,reverse=True)[:3]
-#theres a function called (most_common(3))
+last3=sorted(counts,key=counts.get,reverse=False)[:3]
 #multiply these numbers and print the result
 answer1=top3[0]*top3[1]*top3[2]
+answer2=last3[0]*last3[1]*last3[2]
 print(answer1)
+print(answer2)
