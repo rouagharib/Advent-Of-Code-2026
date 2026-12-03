@@ -1,2 +1,4 @@
 inputs/
 tests/
+config.bat
+node_modules
