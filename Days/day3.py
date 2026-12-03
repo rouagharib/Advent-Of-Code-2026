@@ -18,4 +18,20 @@ for i in range(rows):
                         squares += 1
                     
 
-print(squares)
+
+points = {(i, j) for i in range(rows) for j in range(cols) if lines[i][j] == '#'}
+
+def any_rotation():
+    count = 0
+    for (a, b) in points:
+        for (c, d) in points:
+            if (a, b) == (c, d):
+                continue
+            dr, dc = c - a, d - b             
+            if (c - dc, d + dr) in points and (a - dc, b + dr) in points:
+                count += 1
+    return count // 4                          
+
+
+print("Axis-aligned squares:", squares)
+print("Squares at any rotation:", any_rotation())
