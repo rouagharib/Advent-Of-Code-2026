@@ -43,7 +43,7 @@ def max_robot_distance(program):
 
     return total
 
-path = r'C:\Users\ghjes\Downloads\advent of code 2006\inputs\input2.txt'
+path = r'C:\Users\ghjes\Downloads\advent of code 2026\inputs\input2.txt'
 
 with open(path, 'r') as f:
     program = f.read().strip()
