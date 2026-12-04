@@ -1,4 +1,4 @@
-path = r'C:\Users\ghjes\Downloads\advent of code 2006\inputs\input3.txt'
+path = r'C:\Users\ghjes\Downloads\advent of code 2026\inputs\input3.txt'
 with open(path, "r") as file:
     lines = [line.rstrip("\n") for line in file]
 
