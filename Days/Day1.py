@@ -1,7 +1,7 @@
 import utils.transport
 import utils.session
 #1. open the file
-with open(r'C:\Users\ghjes\Downloads\advent of code 2006\inputs\input1.txt')as f:
+with open(r'C:\Users\ghjes\Downloads\advent of code 2026\inputs\input1.txt')as f:
     #2.(line.strip) skips empty lines, turn each line into an int 
     ids=[int(line) for line in f if line.strip()]
 #3. count how many times each ID appears and put it a a dictionary :example {145:5}
